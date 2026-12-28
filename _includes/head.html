@@ -116,11 +116,6 @@
     {%- for s in site.data.education %}
     { "@type": "CollegeOrUniversity", "name": {{ s.school | jsonify }}, "url": {{ s.url | jsonify }} }{% unless forloop.last %},{% endunless %}
     {%- endfor %}
-  ],
-  "worksFor": {
-    "@type": "Organization",
-    "name": {{ site.data.experience[0].company | jsonify }},
-    "url": {{ site.data.experience[0].url | jsonify }}
-  }
+  ]
 }
 </script>

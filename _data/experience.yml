@@ -7,10 +7,9 @@
   url: https://rivi.co/
   role: ML Engineer
   start: Mar 2024
-  end: Present
-  current: true
+  end: Aug 2026
   summary: >-
-    Own the LLM layer behind Rivi's AI products — agent prompts, retrieval,
+    Owned the LLM layer behind Rivi's AI products — agent prompts, retrieval,
     evaluation and observability — across a multi-tenant production deployment.
   highlights:
     - Drove a <strong>26% gain in response quality</strong> with an LLM-as-judge evaluation pipeline that baselined our AI services and pinpointed their failure modes
@@ -52,7 +51,7 @@
   start: Aug 2023
   end: Mar 2024
   # THIN-ROLE RULE: two unquantified highlights would read as filler beside the
-  # current role's six. The summary already says what they say.
+  # top role's six. The summary already says what they say.
   compact: true
   summary: >-
     First LLM work at Rivi: bringing deep learning and conversational agents
